@@ -6,7 +6,6 @@
     <title>HISTORIA RES - Immutable Historical Reparations Ledger</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        /* Global Styles */
         :root {
             --primary: #7c4dff;
             --primary-dark: #5f34cc;
@@ -38,7 +37,6 @@
             background: var(--darker);
             color: var(--light);
             line-height: 1.6;
-            overflow-x: hidden;
         }
 
         .container {
@@ -82,11 +80,6 @@
             border-radius: 2px;
         }
 
-        h3 {
-            font-size: 1.8rem;
-            color: var(--primary);
-        }
-
         p {
             margin-bottom: 20px;
             color: #cccccc;
@@ -103,23 +96,11 @@
             border: none;
             cursor: pointer;
             transition: var(--transition);
-            text-align: center;
         }
 
         .btn:hover {
             transform: translateY(-3px);
             box-shadow: var(--shadow);
-        }
-
-        .btn-outline {
-            background: transparent;
-            border: 2px solid var(--primary);
-            color: var(--primary);
-        }
-
-        .btn-outline:hover {
-            background: var(--primary);
-            color: white;
         }
 
         .section-title {
@@ -136,7 +117,6 @@
             transform: translateX(-50%);
         }
 
-        /* Header */
         header {
             background: rgba(26, 26, 46, 0.95);
             backdrop-filter: blur(10px);
@@ -162,10 +142,6 @@
             color: transparent;
         }
 
-        .logo span {
-            font-weight: 300;
-        }
-
         nav ul {
             display: flex;
             list-style: none;
@@ -184,31 +160,6 @@
             color: var(--primary);
         }
 
-        nav a:after {
-            content: '';
-            position: absolute;
-            bottom: -5px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--primary);
-            transition: var(--transition);
-        }
-
-        nav a:hover:after {
-            width: 100%;
-        }
-
-        .mobile-menu-btn {
-            display: none;
-            background: none;
-            border: none;
-            color: var(--light);
-            font-size: 1.5rem;
-            cursor: pointer;
-        }
-
-        /* Hero Section */
         .hero {
             padding-top: 180px;
             padding-bottom: 100px;
@@ -224,8 +175,6 @@
 
         .hero-content p {
             font-size: 1.2rem;
-            margin-bottom: 30px;
-            color: #bbbbbb;
         }
 
         .hero-buttons {
@@ -271,52 +220,7 @@
             font-size: 0.9rem;
         }
 
-        /* About Section */
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-            align-items: center;
-        }
-
-        .about-text {
-            font-size: 1.1rem;
-        }
-
-        .about-features {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-            margin-top: 30px;
-        }
-
-        .feature {
-            background: rgba(255, 255, 255, 0.05);
-            padding: 20px;
-            border-radius: var(--border-radius);
-            border-left: 4px solid var(--primary);
-        }
-
-        .feature i {
-            color: var(--primary);
-            font-size: 1.5rem;
-            margin-bottom: 10px;
-        }
-
-        .about-visual {
-            background: linear-gradient(45deg, rgba(124, 77, 255, 0.1), rgba(255, 64, 129, 0.1));
-            padding: 40px;
-            border-radius: var(--border-radius);
-            text-align: center;
-        }
-
-        .about-visual img {
-            max-width: 100%;
-            border-radius: var(--border-radius);
-            box-shadow: var(--shadow);
-        }
-
-        /* Calculator Section */
+        /* Calculator Styles */
         .calculator-section {
             background: rgba(26, 26, 46, 0.5);
         }
@@ -437,9 +341,6 @@
         .damage-section h4 {
             color: var(--primary);
             margin-bottom: 15px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
         }
 
         .damage-grid {
@@ -520,72 +421,6 @@
             to { transform: rotate(360deg); }
         }
 
-        /* Formulas Section */
-        .formulas-section {
-            background: linear-gradient(135deg, rgba(26, 26, 46, 0.8) 0%, rgba(15, 15, 26, 0.9) 100%);
-        }
-
-        .formulas-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 30px;
-        }
-
-        .formula-card {
-            background: rgba(255, 255, 255, 0.05);
-            padding: 30px;
-            border-radius: var(--border-radius);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            transition: var(--transition);
-        }
-
-        .formula-card:hover {
-            border-color: var(--primary);
-            transform: translateY(-5px);
-        }
-
-        .formula-header {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            margin-bottom: 20px;
-        }
-
-        .formula-icon {
-            width: 50px;
-            height: 50px;
-            background: linear-gradient(45deg, var(--primary), var(--secondary));
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-        }
-
-        .formula-code {
-            background: rgba(0, 0, 0, 0.3);
-            padding: 20px;
-            border-radius: 5px;
-            margin: 20px 0;
-            font-family: 'Courier New', monospace;
-            font-size: 1.1rem;
-            line-height: 1.4;
-            overflow-x: auto;
-        }
-
-        .formula-variables {
-            margin-top: 20px;
-            padding-top: 20px;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .variable {
-            display: flex;
-            justify-content: space-between;
-            margin-bottom: 5px;
-            font-size: 0.9rem;
-        }
-
         /* Cases Section */
         .cases-grid {
             display: grid;
@@ -634,6 +469,22 @@
             margin-bottom: 15px;
         }
 
+        .case-quote {
+            background: rgba(124, 77, 255, 0.1);
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            font-style: italic;
+            border-left: 3px solid var(--primary);
+        }
+
+        .case-quote .author {
+            text-align: right;
+            margin-top: 10px;
+            color: var(--primary);
+            font-weight: 500;
+        }
+
         .case-tags {
             display: flex;
             flex-wrap: wrap;
@@ -648,119 +499,134 @@
             font-size: 0.8rem;
         }
 
-        /* Architecture Section */
-        .architecture-steps {
-            max-width: 800px;
-            margin: 0 auto;
-            position: relative;
+        /* Validators Section */
+        .validators-section {
+            background: linear-gradient(135deg, rgba(26, 26, 46, 0.8) 0%, rgba(15, 15, 26, 0.9) 100%);
         }
 
-        .architecture-steps:before {
-            content: '';
-            position: absolute;
-            left: 50px;
-            top: 0;
-            bottom: 0;
-            width: 4px;
-            background: linear-gradient(to bottom, var(--primary), var(--secondary));
-            border-radius: 2px;
+        .validators-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
         }
 
-        .step {
+        .validator-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: var(--transition);
+        }
+
+        .validator-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .validator-type {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .type-traditional {
+            background: rgba(220, 53, 69, 0.2);
+            color: var(--danger);
+        }
+
+        .type-independent {
+            background: rgba(40, 167, 69, 0.2);
+            color: var(--success);
+        }
+
+        .validator-problems, .validator-solutions {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .problem-item, .solution-item {
             display: flex;
-            margin-bottom: 40px;
-            position: relative;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 10px;
         }
 
-        .step-number {
-            width: 100px;
-            height: 100px;
+        .problem-item i {
+            color: var(--danger);
+        }
+
+        .solution-item i {
+            color: var(--success);
+        }
+
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: var(--border-radius);
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: var(--transition);
+        }
+
+        .project-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .project-icon {
+            width: 60px;
+            height: 60px;
             background: linear-gradient(45deg, var(--primary), var(--secondary));
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 2rem;
-            font-weight: 700;
-            flex-shrink: 0;
-            margin-right: 30px;
-            z-index: 1;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
         }
 
-        .step-content {
-            background: rgba(255, 255, 255, 0.05);
-            padding: 30px;
-            border-radius: var(--border-radius);
-            flex: 1;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+        .project-description {
+            color: #bbbbbb;
+            font-size: 0.9rem;
         }
 
-        .step-content h3 {
-            margin-bottom: 10px;
-        }
-
-        /* FAQ Section */
-        .faq-container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .faq-item {
-            background: rgba(255, 255, 255, 0.05);
-            margin-bottom: 15px;
-            border-radius: var(--border-radius);
-            overflow: hidden;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .faq-question {
-            padding: 20px;
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-weight: 500;
-            transition: var(--transition);
-        }
-
-        .faq-question:hover {
-            background: rgba(255, 255, 255, 0.1);
-        }
-
-        .faq-question i {
-            transition: var(--transition);
-        }
-
-        .faq-answer {
-            padding: 0 20px;
-            max-height: 0;
-            overflow: hidden;
-            transition: var(--transition);
-        }
-
-        .faq-item.active .faq-question {
-            background: rgba(124, 77, 255, 0.1);
-            color: var(--primary);
-        }
-
-        .faq-item.active .faq-question i {
-            transform: rotate(180deg);
-        }
-
-        .faq-item.active .faq-answer {
-            padding: 20px;
-            max-height: 500px;
-        }
-
-        /* CTA Section */
-        .cta-section {
-            text-align: center;
+        /* VINDEX Etymology */
+        .etymology-section {
             background: linear-gradient(135deg, rgba(124, 77, 255, 0.1) 0%, rgba(255, 64, 129, 0.1) 100%);
         }
 
-        .cta-content {
-            max-width: 600px;
+        .etymology-content {
+            max-width: 800px;
             margin: 0 auto;
+            text-align: center;
+        }
+
+        .vindex-word {
+            font-size: 4rem;
+            font-weight: 700;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin: 30px 0;
+        }
+
+        .etymology-explanation {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            text-align: left;
+            margin-top: 30px;
         }
 
         /* Footer */
@@ -826,10 +692,6 @@
 
         /* Responsive Design */
         @media (max-width: 992px) {
-            .about-content {
-                grid-template-columns: 1fr;
-            }
-            
             .hero-stats {
                 grid-template-columns: repeat(2, 1fr);
             }
@@ -852,61 +714,12 @@
                 font-size: 2rem;
             }
             
-            .mobile-menu-btn {
-                display: block;
-            }
-            
-            nav ul {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(26, 26, 46, 0.95);
-                flex-direction: column;
-                padding: 20px;
-                gap: 15px;
-            }
-            
-            nav ul.active {
-                display: flex;
-            }
-            
             .hero-buttons {
                 flex-direction: column;
                 align-items: center;
             }
             
-            .about-features {
-                grid-template-columns: 1fr;
-            }
-            
             .damage-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .architecture-steps:before {
-                left: 40px;
-            }
-            
-            .step-number {
-                width: 80px;
-                height: 80px;
-                font-size: 1.5rem;
-                margin-right: 20px;
-            }
-        }
-
-        @media (max-width: 576px) {
-            .hero-stats {
-                grid-template-columns: 1fr;
-            }
-            
-            .formulas-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .footer-content {
                 grid-template-columns: 1fr;
             }
             
@@ -920,6 +733,24 @@
                 flex-wrap: wrap;
                 justify-content: center;
             }
+            
+            .vindex-word {
+                font-size: 3rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-stats {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .validators-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -928,18 +759,14 @@
     <header>
         <div class="container header-container">
             <a href="#" class="logo">HISTORIA<span>RES</span></a>
-            <button class="mobile-menu-btn" id="mobileMenuBtn">
-                <i class="fas fa-bars"></i>
-            </button>
             <nav>
-                <ul id="navMenu">
+                <ul>
                     <li><a href="#hero">Home</a></li>
-                    <li><a href="#about">About</a></li>
                     <li><a href="#calculator">Calculator</a></li>
-                    <li><a href="#formulas">Formulas</a></li>
                     <li><a href="#cases">Cases</a></li>
-                    <li><a href="#architecture">Architecture</a></li>
-                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#validators">Validators</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#etymology">VINDEX</a></li>
                 </ul>
             </nav>
         </div>
@@ -954,13 +781,13 @@
                 <p>An immutable blockchain ledger for calculating, tracking, and executing historical reparations using decentralized governance and mathematical justice.</p>
                 <div class="hero-buttons">
                     <a href="#calculator" class="btn">Try Calculator</a>
-                    <a href="#about" class="btn btn-outline">Learn More</a>
+                    <a href="#cases" class="btn" style="background: transparent; border: 2px solid var(--primary);">View Cases</a>
                 </div>
             </div>
             <div class="hero-stats">
                 <div class="stat-card">
-                    <div class="stat-number">21B</div>
-                    <div class="stat-label">Total VINDEX Supply</div>
+                    <div class="stat-number">VINDEX</div>
+                    <div class="stat-label">Value Index Token</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-number">214.7M</div>
@@ -973,51 +800,6 @@
                 <div class="stat-card">
                     <div class="stat-number">1000+</div>
                     <div class="stat-label">Historical Cases</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-title">
-                <h2>About HISTORIA RES</h2>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <h3>Mathematical Justice for Historical Wrongs</h3>
-                    <p>HISTORIA RES is a revolutionary blockchain-based system that addresses historical injustices through transparent mathematical models and decentralized governance.</p>
-                    <p>Unlike traditional reparations systems that are political, inconsistent, and opaque, HISTORIA RES creates an immutable ledger where historical damages are calculated using consistent formulas that account for the exponential growth of harm over time.</p>
-                    <div class="about-features">
-                        <div class="feature">
-                            <i class="fas fa-calculator"></i>
-                            <h4>Mathematical Models</h4>
-                            <p>Complex formulas for calculating historical damages with time compounding</p>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-balance-scale"></i>
-                            <h4>Decentralized Governance</h4>
-                            <p>DAO-driven decision making for reparations projects</p>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-link"></i>
-                            <h4>Blockchain Transparency</h4>
-                            <p>All calculations and transactions immutably recorded</p>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-chart-line"></i>
-                            <h4>Automatic Calibration</h4>
-                            <p>Machine learning optimization based on historical data</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-visual">
-                    <h3>How It Works</h3>
-                    <p>1. Submit historical case with evidence</p>
-                    <p>2. Validators verify and calculate reparations</p>
-                    <p>3. DAO votes on funding projects</p>
-                    <p>4. Smart contracts execute payments</p>
                 </div>
             </div>
         </div>
@@ -1048,12 +830,11 @@
                     </div>
                 </div>
                 <div class="calculator-body">
-                    <!-- Calculator Form -->
                     <div class="calculator-form">
                         <div id="genocide-calc" class="calc-form">
                             <div class="form-group">
                                 <label for="caseName">Case Name</label>
-                                <input type="text" id="caseName" placeholder="Enter historical case name" value="Historical Genocide">
+                                <input type="text" id="caseName" placeholder="Enter historical case name" value="British Bengal Genocide">
                             </div>
                             
                             <div class="damage-section">
@@ -1061,18 +842,18 @@
                                 <div class="damage-grid">
                                     <div class="form-group">
                                         <label for="livesLost">
-                                            Lives Lost: <span id="livesLostValue" class="slider-value">1,000,000</span>
+                                            Lives Lost: <span id="livesLostValue" class="slider-value">10,000,000</span>
                                         </label>
                                         <div class="slider-container">
-                                            <input type="range" id="livesLost" min="1000" max="10000000" value="1000000" step="1000">
+                                            <input type="range" id="livesLost" min="1000" max="50000000" value="10000000" step="100000">
                                         </div>
                                     </div>
                                     <div class="form-group">
                                         <label for="lifeYears">
-                                            Life Years Lost: <span id="lifeYearsValue" class="slider-value">25</span>
+                                            Life Years Lost: <span id="lifeYearsValue" class="slider-value">30</span>
                                         </label>
                                         <div class="slider-container">
-                                            <input type="range" id="lifeYears" min="1" max="50" value="25">
+                                            <input type="range" id="lifeYears" min="1" max="50" value="30">
                                         </div>
                                     </div>
                                 </div>
@@ -1082,10 +863,10 @@
                                 <h4><i class="fas fa-brain"></i> Psychological Damage</h4>
                                 <div class="form-group">
                                     <label for="trauma">
-                                        Generational Trauma: <span id="traumaValue" class="slider-value">50%</span>
+                                        Generational Trauma: <span id="traumaValue" class="slider-value">70%</span>
                                     </label>
                                     <div class="slider-container">
-                                        <input type="range" id="trauma" min="0" max="100" value="50">
+                                        <input type="range" id="trauma" min="0" max="100" value="70">
                                     </div>
                                 </div>
                             </div>
@@ -1094,42 +875,23 @@
                                 <h4><i class="fas fa-history"></i> Time Factor</h4>
                                 <div class="form-group">
                                     <label for="yearsSince">
-                                        Years Since Crime: <span id="yearsValue" class="slider-value">100</span>
+                                        Years Since Crime: <span id="yearsValue" class="slider-value">180</span>
                                     </label>
                                     <div class="slider-container">
-                                        <input type="range" id="yearsSince" min="1" max="500" value="100">
+                                        <input type="range" id="yearsSince" min="1" max="500" value="180">
                                     </div>
                                 </div>
                             </div>
                             
-                            <div class="damage-section">
-                                <h4><i class="fas fa-landmark"></i> Cultural & Economic Damage</h4>
-                                <div class="damage-grid">
-                                    <div class="form-group">
-                                        <label for="artifactsStolen">Artifacts Stolen</label>
-                                        <input type="number" id="artifactsStolen" value="5000">
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="languagesLost">Languages Lost</label>
-                                        <input type="number" id="languagesLost" value="5">
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="landStolen">Land Stolen (km²)</label>
-                                        <input type="number" id="landStolen" value="10000">
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="resourcesValue">Resources ($M)</label>
-                                        <input type="number" id="resourcesValue" value="100">
-                                    </div>
-                                </div>
-                            </div>
+                            <button class="btn" style="width: 100%; margin-top: 20px;" onclick="calculateReparations()">
+                                <i class="fas fa-calculator"></i> CALCULATE REPARATIONS
+                            </button>
                         </div>
                         
                         <div id="artifact-calc" class="calc-form" style="display: none;">
-                            <!-- Artifact calculator form -->
                             <div class="form-group">
                                 <label for="artifactName">Artifact Name</label>
-                                <input type="text" id="artifactName" placeholder="Enter artifact name" value="Benin Bronze">
+                                <input type="text" id="artifactName" placeholder="Enter artifact name" value="Emerald Buddha">
                             </div>
                             
                             <div class="form-group">
@@ -1145,30 +907,33 @@
                             
                             <div class="form-group">
                                 <label for="culturalSignificance">
-                                    Cultural Significance: <span id="culturalValue" class="slider-value">80%</span>
+                                    Cultural Significance: <span id="culturalValue" class="slider-value">95%</span>
                                 </label>
                                 <div class="slider-container">
-                                    <input type="range" id="culturalSignificance" min="0" max="100" value="80">
+                                    <input type="range" id="culturalSignificance" min="0" max="100" value="95">
                                 </div>
                             </div>
                             
                             <div class="form-group">
                                 <label for="yearsHeld">
-                                    Years Held Illegally: <span id="heldValue" class="slider-value">126</span>
+                                    Years Held Illegally: <span id="heldValue" class="slider-value">230</span>
                                 </label>
                                 <div class="slider-container">
-                                    <input type="range" id="yearsHeld" min="1" max="500" value="126">
+                                    <input type="range" id="yearsHeld" min="1" max="500" value="230">
                                 </div>
                             </div>
                             
                             <div class="form-group">
                                 <label for="tourismLoss">Annual Tourism Loss ($M)</label>
-                                <input type="number" id="tourismLoss" value="10">
+                                <input type="number" id="tourismLoss" value="150">
                             </div>
+                            
+                            <button class="btn" style="width: 100%; margin-top: 20px;" onclick="calculateReparations()">
+                                <i class="fas fa-gem"></i> CALCULATE ARTIFACT VALUE
+                            </button>
                         </div>
                         
                         <div id="resource-calc" class="calc-form" style="display: none;">
-                            <!-- Resource calculator form -->
                             <div class="form-group">
                                 <label for="resourceType">Resource Type</label>
                                 <select id="resourceType">
@@ -1183,25 +948,24 @@
                             
                             <div class="form-group">
                                 <label for="resourceAmount">Amount Stolen (tons)</label>
-                                <input type="number" id="resourceAmount" value="10000">
+                                <input type="number" id="resourceAmount" value="50000">
                             </div>
                             
                             <div class="form-group">
                                 <label for="yearsExploited">
-                                    Years of Exploitation: <span id="exploitedValue" class="slider-value">50</span>
+                                    Years of Exploitation: <span id="exploitedValue" class="slider-value">80</span>
                                 </label>
                                 <div class="slider-container">
-                                    <input type="range" id="yearsExploited" min="1" max="200" value="50">
+                                    <input type="range" id="yearsExploited" min="1" max="200" value="80">
                                 </div>
                             </div>
+                            
+                            <button class="btn" style="width: 100%; margin-top: 20px;" onclick="calculateReparations()">
+                                <i class="fas fa-industry"></i> CALCULATE RESOURCE THEFT
+                            </button>
                         </div>
-                        
-                        <button class="btn" style="width: 100%;" onclick="calculateReparations()">
-                            <i class="fas fa-calculator"></i> CALCULATE REPARATIONS
-                        </button>
                     </div>
                     
-                    <!-- Calculator Results -->
                     <div class="calculator-results">
                         <div class="loading" id="loading">
                             <div class="spinner"></div>
@@ -1216,7 +980,7 @@
                         
                         <div class="results-content" id="resultsContent">
                             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
-                                <h3 id="resultTitle">Case: Historical Genocide</h3>
+                                <h3 id="resultTitle">Case: British Bengal Genocide</h3>
                                 <span id="resultType" style="background: var(--primary); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.9rem;">GENOCIDE</span>
                             </div>
                             
@@ -1270,119 +1034,6 @@
         </div>
     </section>
 
-    <!-- Formulas Section -->
-    <section id="formulas" class="formulas-section">
-        <div class="container">
-            <div class="section-title">
-                <h2>Mathematical Formulas</h2>
-            </div>
-            <div class="formulas-grid">
-                <div class="formula-card">
-                    <div class="formula-header">
-                        <div class="formula-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <div>
-                            <h3>Genocide Formula</h3>
-                            <p style="color: #bbbbbb; font-size: 0.9rem;">For mass human rights violations</p>
-                        </div>
-                    </div>
-                    <div class="formula-code">
-                        V = (L × 1,000,000 + Y × 50,000) × (1 + T/100) × (1.1)^t
-                    </div>
-                    <div class="formula-variables">
-                        <div class="variable">
-                            <span>L = Lives lost</span>
-                            <span>1,000,000 VINDEX</span>
-                        </div>
-                        <div class="variable">
-                            <span>Y = Life years lost</span>
-                            <span>50,000 VINDEX/year</span>
-                        </div>
-                        <div class="variable">
-                            <span>T = Trauma percentage</span>
-                            <span>0-100%</span>
-                        </div>
-                        <div class="variable">
-                            <span>t = Years since crime</span>
-                            <span>Capped at 100 years</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="formula-card">
-                    <div class="formula-header">
-                        <div class="formula-icon">
-                            <i class="fas fa-landmark"></i>
-                        </div>
-                        <div>
-                            <h3>Cultural Artifact Formula</h3>
-                            <p style="color: #bbbbbb; font-size: 0.9rem;">For stolen cultural heritage</p>
-                        </div>
-                    </div>
-                    <div class="formula-code">
-                        V = B × C × S × (1 + r)^d + T × (1.05)^y
-                    </div>
-                    <div class="formula-variables">
-                        <div class="variable">
-                            <span>B = Base value</span>
-                            <span>50,000 VINDEX</span>
-                        </div>
-                        <div class="variable">
-                            <span>C = Class multiplier</span>
-                            <span>1-1000×</span>
-                        </div>
-                        <div class="variable">
-                            <span>S = Cultural score</span>
-                            <span>0-100%</span>
-                        </div>
-                        <div class="variable">
-                            <span>r = Daily premium rate</span>
-                            <span>0.01-2%</span>
-                        </div>
-                        <div class="variable">
-                            <span>T = Tourism loss</span>
-                            <span>Annual USD</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="formula-card">
-                    <div class="formula-header">
-                        <div class="formula-icon">
-                            <i class="fas fa-gem"></i>
-                        </div>
-                        <div>
-                            <h3>Resource Theft Formula</h3>
-                            <p style="color: #bbbbbb; font-size: 0.9rem;">For stolen natural resources</p>
-                        </div>
-                    </div>
-                    <div class="formula-code">
-                        V = Q × P × (1.08)^y
-                    </div>
-                    <div class="formula-variables">
-                        <div class="variable">
-                            <span>Q = Quantity stolen</span>
-                            <span>In tons/kg</span>
-                        </div>
-                        <div class="variable">
-                            <span>P = Market price</span>
-                            <span>Current USD value</span>
-                        </div>
-                        <div class="variable">
-                            <span>y = Years of exploitation</span>
-                            <span>No cap</span>
-                        </div>
-                        <div class="variable">
-                            <span>Compounding rate</span>
-                            <span>8% annually</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Historical Cases Section -->
     <section id="cases">
         <div class="container">
@@ -1392,32 +1043,48 @@
             <div class="cases-grid">
                 <div class="case-card">
                     <div class="case-header">
-                        <div class="case-name">Holocaust</div>
-                        <div class="case-value">86.4M VINDEX</div>
+                        <div class="case-name">British Bengal Genocide</div>
+                        <div class="case-value">347.2M VINDEX</div>
                     </div>
                     <div class="case-body">
-                        <p class="case-details">6 million lives lost, 1933-1945, Nazi Germany</p>
-                        <p>Systematic genocide of Jews, Roma, disabled, and other groups. Cultural destruction of entire communities.</p>
+                        <p class="case-details">10+ million lives lost, 1769-1947, British East India Company</p>
+                        <p>Systematic starvation policies, destruction of local industry, forced cultivation of opium. Multiple famines engineered through resource extraction policies.</p>
+                        
+                        <div class="case-quote">
+                            "The famine was their own fault for breeding like rabbits."
+                            <div class="author">- Winston Churchill, 1943</div>
+                        </div>
+                        
+                        <p>Churchill diverted food from starving Bengal to British soldiers, while blaming the victims. This represents classic colonial dehumanization.</p>
+                        
                         <div class="case-tags">
-                            <span class="tag">Genocide</span>
-                            <span class="tag">Germany</span>
-                            <span class="tag">WWII</span>
+                            <span class="tag">Colonial Genocide</span>
+                            <span class="tag">British Empire</span>
+                            <span class="tag">Famine Engineering</span>
+                            <span class="tag">India</span>
                         </div>
                     </div>
                 </div>
                 
                 <div class="case-card">
                     <div class="case-header">
-                        <div class="case-name">Belgian Congo</div>
-                        <div class="case-value">52.1M VINDEX</div>
+                        <div class="case-name">Laos Cultural Theft by Siam</div>
+                        <div class="case-value">84.3M VINDEX</div>
                     </div>
                     <div class="case-body">
-                        <p class="case-details">10 million lives lost, 1885-1908, Belgian colonization</p>
-                        <p>Forced labor, mutilations, resource theft of rubber and ivory. Population reduced by 50%.</p>
+                        <p class="case-details">Complete cultural erasure, 1779-Present, Siam (Thailand)</p>
+                        <p>Systematic theft of Laotian cultural heritage including the Emerald Buddha (Wat Phra Kaew), manuscripts, artifacts, and forced relocation of artisans to Bangkok.</p>
+                        
+                        <p>The Emerald Buddha, stolen from Vientiane in 1779, now generates billions in tourism revenue for Thailand while Laos remains one of Asia's poorest countries.</p>
+                        
+                        <p>Complete cultural appropriation: Thai claims of being the center of Theravada Buddhism while systematically erasing Laotian contributions.</p>
+                        
                         <div class="case-tags">
-                            <span class="tag">Colonialism</span>
-                            <span class="tag">Belgium</span>
-                            <span class="tag">Resource Theft</span>
+                            <span class="tag">Cultural Genocide</span>
+                            <span class="tag">Thailand</span>
+                            <span class="tag">Laos</span>
+                            <span class="tag">Artifact Theft</span>
+                            <span class="tag">Tourism Revenue Loss</span>
                         </div>
                     </div>
                 </div>
@@ -1429,7 +1096,7 @@
                     </div>
                     <div class="case-body">
                         <p class="case-details">12 million enslaved, 1500-1900, Multiple European nations</p>
-                        <p>Forced migration, cultural destruction, economic exploitation over 400 years.</p>
+                        <p>Forced migration, cultural destruction, economic exploitation over 400 years. Generational trauma that continues to affect descendants.</p>
                         <div class="case-tags">
                             <span class="tag">Slavery</span>
                             <span class="tag">International</span>
@@ -1440,16 +1107,16 @@
                 
                 <div class="case-card">
                     <div class="case-header">
-                        <div class="case-name">Benin Bronzes</div>
-                        <div class="case-value">3.8M VINDEX</div>
+                        <div class="case-name">Belgian Congo</div>
+                        <div class="case-value">52.1M VINDEX</div>
                     </div>
                     <div class="case-body">
-                        <p class="case-details">5,000 artifacts stolen, 1897-Present, British Empire</p>
-                        <p>Cultural treasures looted during British punitive expedition. Held in Western museums.</p>
+                        <p class="case-details">10 million lives lost, 1885-1908, Belgian colonization</p>
+                        <p>Forced labor, mutilations, resource theft of rubber and ivory. Population reduced by 50% through brutal exploitation.</p>
                         <div class="case-tags">
-                            <span class="tag">Cultural Theft</span>
-                            <span class="tag">Nigeria</span>
-                            <span class="tag">British Empire</span>
+                            <span class="tag">Colonialism</span>
+                            <span class="tag">Belgium</span>
+                            <span class="tag">Resource Theft</span>
                         </div>
                     </div>
                 </div>
@@ -1457,135 +1124,242 @@
         </div>
     </section>
 
-    <!-- Architecture Section -->
-    <section id="architecture">
+    <!-- Validators Section -->
+    <section id="validators" class="validators-section">
         <div class="container">
             <div class="section-title">
-                <h2>System Architecture</h2>
+                <h2>Validator System</h2>
             </div>
-            <div class="architecture-steps">
-                <div class="step">
-                    <div class="step-number">1</div>
-                    <div class="step-content">
-                        <h3>Case Submission</h3>
-                        <p>Researchers submit historical cases with evidence through the decentralized platform. Each submission includes demographic, economic, cultural, and psychological damage assessments.</p>
+            <div class="validators-grid">
+                <div class="validator-card">
+                    <div class="validator-type type-traditional">TRADITIONAL ACADEMIA</div>
+                    <h3>The Problem with "Accredited" Historians</h3>
+                    
+                    <div class="validator-problems">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Systemic Issues:</h4>
+                        <div class="problem-item">
+                            <i class="fas fa-university"></i>
+                            <div>
+                                <strong>Government Funding Bias</strong>
+                                <p>Academic institutions depend on government grants and political favor</p>
+                            </div>
+                        </div>
+                        <div class="problem-item">
+                            <i class="fas fa-eye-slash"></i>
+                            <div>
+                                <strong>Willful Ignorance</strong>
+                                <p>Systematic omission of uncomfortable historical facts</p>
+                            </div>
+                        </div>
+                        <div class="problem-item">
+                            <i class="fas fa-volume-mute"></i>
+                            <div>
+                                <strong>Silencing Mechanisms</strong>
+                                <p>Career consequences for historians who challenge official narratives</p>
+                            </div>
+                        </div>
+                        <div class="problem-item">
+                            <i class="fas fa-flag"></i>
+                            <div>
+                                <strong>Nationalist Historiography</strong>
+                                <p>History written by victors to justify current power structures</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 
-                <div class="step">
-                    <div class="step-number">2</div>
-                    <div class="step-content">
-                        <h3>Validator Review</h3>
-                        <p>Expert validators (historians, economists, legal scholars) review cases using Proof of Historical Research (PoHR). Consensus of 5+ validators required for case validation.</p>
+                <div class="validator-card">
+                    <div class="validator-type type-independent">INDEPENDENT VALIDATORS</div>
+                    <h3>The HISTORIA RES Solution</h3>
+                    
+                    <div class="validator-solutions">
+                        <h4><i class="fas fa-check-circle"></i> Our Approach:</h4>
+                        <div class="solution-item">
+                            <i class="fas fa-youtube"></i>
+                            <div>
+                                <strong>YouTube Historians & Researchers</strong>
+                                <p>Independent creators with proven track records of factual reporting</p>
+                            </div>
+                        </div>
+                        <div class="solution-item">
+                            <i class="fas fa-book-open"></i>
+                            <div>
+                                <strong>Published Independent Researchers</strong>
+                                <p>Authors with peer-reviewed but independently funded research</p>
+                            </div>
+                        </div>
+                        <div class="solution-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <strong>Community-Nominated Experts</strong>
+                                <p>Local historians and cultural bearers from affected communities</p>
+                            </div>
+                        </div>
+                        <div class="solution-item">
+                            <i class="fas fa-transparency"></i>
+                            <div>
+                                <strong>Transparency & Accountability</strong>
+                                <p>All validator identities, credentials, and voting records public</p>
+                            </div>
+                        </div>
                     </div>
-                </div>
-                
-                <div class="step">
-                    <div class="step-number">3</div>
-                    <div class="step-content">
-                        <h3>Automated Calculation</h3>
-                        <p>Smart contracts automatically calculate reparations using calibrated mathematical formulas. Time compounding and trauma multipliers are applied based on case specifics.</p>
-                    </div>
-                </div>
-                
-                <div class="step">
-                    <div class="step-number">4</div>
-                    <div class="step-content">
-                        <h3>DAO Governance</h3>
-                        <p>VINDEX token holders vote on reparations projects through decentralized governance. Projects are funded based on community impact, feasibility, and alignment with reparations goals.</p>
-                    </div>
-                </div>
-                
-                <div class="step">
-                    <div class="step-number">5</div>
-                    <div class="step-content">
-                        <h3>Project Execution</h3>
-                        <p>Funded projects are executed with smart contract-controlled disbursements. Progress is tracked on-chain with milestone-based payments and community oversight.</p>
+                    
+                    <div style="margin-top: 20px; padding: 15px; background: rgba(40, 167, 69, 0.1); border-radius: 5px;">
+                        <h4><i class="fas fa-shield-alt"></i> Verification Process:</h4>
+                        <p>Each validator must provide:</p>
+                        <ul style="padding-left: 20px; margin-top: 10px;">
+                            <li>Public portfolio of historical research</li>
+                            <li>Video content demonstrating expertise</li>
+                            <li>Community endorsement from affected groups</li>
+                            <li>Stake in VINDEX tokens (skin in the game)</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FAQ Section -->
-    <section id="faq">
+    <!-- Projects Section -->
+    <section id="projects">
         <div class="container">
             <div class="section-title">
-                <h2>Frequently Asked Questions</h2>
+                <h2>Project-Based Reparations</h2>
             </div>
-            <div class="faq-container">
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        What is VINDEX?
-                        <i class="fas fa-chevron-down"></i>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">
+                HISTORIA RES is a project-oriented network focused on tangible development in affected communities. 
+                All funding is directed through smart contracts with time-locked withdrawals to prevent speculation.
+            </p>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-child"></i>
                     </div>
-                    <div class="faq-answer">
-                        <p>VINDEX is the native token of HISTORIA RES, representing value in the historical reparations system. Total supply is 21 billion tokens, mimicking Bitcoin's scarcity model. VINDEX is used for calculating reparations, governance voting, and funding projects.</p>
-                    </div>
+                    <h3>Education Support Program</h3>
+                    <p class="project-description">
+                        <strong>Parental Education Stipends:</strong> Parents receive monthly VINDEX payments when children attend school regularly. Addresses poverty-driven child labor in villages.
+                    </p>
+                    <p class="project-description">
+                        <strong>Smart Contract Feature:</strong> Payments automatically stop if attendance drops below 85%. Funds can only be used for educational expenses.
+                    </p>
                 </div>
                 
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        How are calculations verified?
-                        <i class="fas fa-chevron-down"></i>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-recycle"></i>
                     </div>
-                    <div class="faq-answer">
-                        <p>All calculations are performed by smart contracts on the blockchain, making them transparent and auditable. The mathematical formulas are publicly available and calibrated against real historical reparations data. Validators ensure input data accuracy.</p>
-                    </div>
+                    <h3>Plastic-to-Fuel Micro-Factories</h3>
+                    <p class="project-description">
+                        <strong>Local Processing Centers:</strong> One factory per 20km radius in populated areas. Converts plastic waste into diesel fuel, creating local jobs and solving waste problems.
+                    </p>
+                    <p class="project-description">
+                        <strong>Economic Model:</strong> 60% community ownership, 30% reinvestment, 10% HISTORIA RES maintenance fund.
+                    </p>
                 </div>
                 
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        What prevents hyperinflation?
-                        <i class="fas fa-chevron-down"></i>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-heartbeat"></i>
                     </div>
-                    <div class="faq-answer">
-                        <p>HISTORIA RES implements multiple capping mechanisms: per-case caps based on crime type, global caps as percentage of total supply, and time-based caps for very old cases. The system also has a halving schedule every 4 years.</p>
-                    </div>
+                    <h3>Traditional Medicine Research</h3>
+                    <p class="project-description">
+                        <strong>Cultural Preservation & Modern Research:</strong> Centers documenting traditional healing knowledge while conducting scientific validation.
+                    </p>
+                    <p class="project-description">
+                        <strong>IP Protection:</strong> All discoveries patented under community collective ownership, with revenue sharing through smart contracts.
+                    </p>
                 </div>
                 
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        How does time compounding work?
-                        <i class="fas fa-chevron-down"></i>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-landmark"></i>
                     </div>
-                    <div class="faq-answer">
-                        <p>Time compounding recognizes that historical harm grows exponentially. Each year of delayed justice increases the moral and economic debt. The system applies annual compounding rates: 10% for genocide, 5-8% for other crimes, capped at 100 years.</p>
-                    </div>
+                    <h3>Cultural Restoration Centers</h3>
+                    <p class="project-description">
+                        <strong>Local Cultural Hubs:</strong> Museums, language schools, craft workshops in affected villages. Digital archives of stolen artifacts with VR experiences.
+                    </p>
+                    <p class="project-description">
+                        <strong>Tourism Revenue:</strong> 100% of generated income stays in community through transparent blockchain accounting.
+                    </p>
                 </div>
-                
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        Who can become a validator?
-                        <i class="fas fa-chevron-down"></i>
+            </div>
+            
+            <div style="margin-top: 50px; background: rgba(124, 77, 255, 0.1); padding: 30px; border-radius: var(--border-radius);">
+                <h3 style="text-align: center;"><i class="fas fa-lock"></i> Anti-Speculation Mechanisms</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px;">
+                    <div>
+                        <h4><i class="fas fa-clock"></i> Time-Locked Withdrawals</h4>
+                        <p>Funds can only be withdrawn gradually over 3-5 years to prevent market dumping.</p>
                     </div>
-                    <div class="faq-answer">
-                        <p>Validators must have relevant academic credentials, stake VINDEX tokens, and demonstrate expertise in historical research. The Proof of Historical Research (PoHR) system ensures validator quality and prevents fraudulent submissions.</p>
+                    <div>
+                        <h4><i class="fas fa-project-diagram"></i> Project-Linked Funding</h4>
+                        <p>VINDEX can only be converted to fiat through approved project expenditures.</p>
                     </div>
-                </div>
-                
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)">
-                        What types of projects are funded?
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Reparations projects include: cultural centers and museums, educational programs, healthcare facilities, environmental restoration, infrastructure development, and direct community support. All projects are proposed and voted on by the DAO.</p>
+                    <div>
+                        <h4><i class="fas fa-vote-yea"></i> DAO Approval Required</h4>
+                        <p>Large withdrawals require community voting to ensure proper use of funds.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="cta-section">
+    <!-- VINDEX Etymology -->
+    <section id="etymology" class="etymology-section">
         <div class="container">
-            <div class="cta-content">
-                <h2>Join the Movement for Historical Justice</h2>
-                <p>Be part of the solution to address historical wrongs through transparent, mathematical justice.</p>
-                <div style="display: flex; gap: 20px; justify-content: center; margin-top: 30px;">
-                    <a href="#calculator" class="btn">Try the Calculator</a>
-                    <a href="#" class="btn btn-outline">Read Whitepaper</a>
+            <div class="section-title">
+                <h2>The Meaning of VINDEX</h2>
+            </div>
+            <div class="etymology-content">
+                <div class="vindex-word">VINDEX</div>
+                
+                <p style="font-size: 1.2rem;">
+                    From Latin <strong>"vindex"</strong> (pronounced: win-deks)
+                </p>
+                
+                <div class="etymology-explanation">
+                    <h3><i class="fas fa-language"></i> Etymology & Meaning:</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 20px 0;">
+                        <div>
+                            <h4>Latin Roots:</h4>
+                            <p><strong>vindicāre</strong> - to claim, to avenge, to punish</p>
+                            <p><strong>vindex</strong> - protector, defender, avenger</p>
+                        </div>
+                        <div>
+                            <h4>Legal Context:</h4>
+                            <p>In Roman law, <em>vindex</em> was the legal representative who defended the rights of another</p>
+                            <p>The one who brings justice on behalf of the wronged</p>
+                        </div>
+                    </div>
+                    
+                    <h3><i class="fas fa-balance-scale"></i> Why VINDEX for HISTORIA RES:</h3>
+                    <p>The name embodies our mission:</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(124, 77, 255, 0.1); padding: 15px; border-radius: 5px;">
+                            <h4><i class="fas fa-shield-alt"></i> Protector</h4>
+                            <p>Protecting historical truth from erasure and distortion</p>
+                        </div>
+                        <div style="background: rgba(124, 77, 255, 0.1); padding: 15px; border-radius: 5px;">
+                            <h4><i class="fas fa-gavel"></i> Avenger</h4>
+                            <p>Bringing justice for historical wrongs through reparations</p>
+                        </div>
+                        <div style="background: rgba(124, 77, 255, 0.1); padding: 15px; border-radius: 5px;">
+                            <h4><i class="fas fa-hands-helping"></i> Defender</h4>
+                            <p>Defending the rights of affected communities and descendants</p>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 30px; padding: 20px; background: rgba(0, 0, 0, 0.3); border-radius: 5px;">
+                        <h4><i class="fas fa-lightbulb"></i> Symbolism:</h4>
+                        <p>VINDEX represents the voice of history itself - the claim that historical wrongs cannot be ignored, 
+                           the protection of truth against political manipulation, and the defense of those who suffered 
+                           through generations of silence.</p>
+                        <p style="margin-top: 10px; font-style: italic;">
+                            "Vindex" is history's legal representative in the court of time.
+                        </p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -1605,32 +1379,31 @@
                     <h4>Navigation</h4>
                     <ul>
                         <li><a href="#hero">Home</a></li>
-                        <li><a href="#about">About</a></li>
                         <li><a href="#calculator">Calculator</a></li>
-                        <li><a href="#formulas">Formulas</a></li>
                         <li><a href="#cases">Cases</a></li>
+                        <li><a href="#validators">Validators</a></li>
+                        <li><a href="#projects">Projects</a></li>
                     </ul>
                 </div>
                 
                 <div class="footer-links">
-                    <h4>Resources</h4>
+                    <h4>Historical Cases</h4>
                     <ul>
-                        <li><a href="#">Whitepaper</a></li>
-                        <li><a href="#">Documentation</a></li>
-                        <li><a href="#">API Reference</a></li>
-                        <li><a href="#">GitHub</a></li>
-                        <li><a href="#">Blog</a></li>
+                        <li><a href="#cases">Bengal Genocide</a></li>
+                        <li><a href="#cases">Laos Cultural Theft</a></li>
+                        <li><a href="#cases">Transatlantic Slavery</a></li>
+                        <li><a href="#cases">Belgian Congo</a></li>
                     </ul>
                 </div>
                 
                 <div class="footer-links">
-                    <h4>Contact</h4>
+                    <h4>Join the Movement</h4>
                     <ul>
-                        <li><a href="#">Twitter</a></li>
-                        <li><a href="#">Discord</a></li>
-                        <li><a href="#">Telegram</a></li>
-                        <li><a href="#">Email</a></li>
-                        <li><a href="#">Contact Form</a></li>
+                        <li><a href="#">Become Validator</a></li>
+                        <li><a href="#">Submit Historical Case</a></li>
+                        <li><a href="#">Propose Project</a></li>
+                        <li><a href="#">DAO Governance</a></li>
+                        <li><a href="#">Research Partnerships</a></li>
                     </ul>
                 </div>
             </div>
@@ -1638,31 +1411,16 @@
             <div class="footer-bottom">
                 <p>&copy; 2024 HISTORIA RES. All rights reserved.</p>
                 <p style="margin-top: 10px; font-size: 0.8rem; color: #666666;">
-                    This website is for demonstration purposes. HISTORIA RES is a conceptual project exploring blockchain-based historical reparations.
+                    "The arc of the moral universe is long, but it bends toward justice." - Martin Luther King Jr.
+                </p>
+                <p style="margin-top: 5px; font-size: 0.8rem; color: #666666;">
+                    This website demonstrates the HISTORIA RES concept. VINDEX is a symbolic token representing historical justice value.
                 </p>
             </div>
         </div>
     </footer>
 
     <script>
-        // Mobile Menu Toggle
-        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
-            document.getElementById('navMenu').classList.toggle('active');
-        });
-
-        // Close mobile menu when clicking a link
-        document.querySelectorAll('nav a').forEach(link => {
-            link.addEventListener('click', function() {
-                document.getElementById('navMenu').classList.remove('active');
-            });
-        });
-
-        // FAQ Toggle
-        function toggleFAQ(element) {
-            const faqItem = element.parentElement;
-            faqItem.classList.toggle('active');
-        }
-
         // Calculator Switching
         let currentCalculator = 'genocide';
 
@@ -1739,7 +1497,6 @@
         function calculateReparations() {
             showLoading();
             
-            // Simulate calculation time
             setTimeout(() => {
                 if (currentCalculator === 'genocide') {
                     calculateGenocideReparations();
@@ -1753,42 +1510,37 @@
         }
 
         function calculateGenocideReparations() {
-            // Get input values
-            const caseName = document.getElementById('caseName').value || 'Historical Case';
+            const caseName = document.getElementById('caseName').value || 'Historical Genocide';
             const livesLost = parseInt(document.getElementById('livesLost').value);
             const lifeYears = parseInt(document.getElementById('lifeYears').value);
             const trauma = parseInt(document.getElementById('trauma').value) / 100;
             const yearsSince = parseInt(document.getElementById('yearsSince').value);
-            const artifacts = parseInt(document.getElementById('artifactsStolen').value) || 0;
-            const languages = parseInt(document.getElementById('languagesLost').value) || 0;
-            const land = parseInt(document.getElementById('landStolen').value) || 0;
-            const resources = parseInt(document.getElementById('resourcesValue').value) || 0;
             
             // Calculate base human cost
-            const lifeValue = 1000000; // 1M VINDEX per life
-            const lifeYearValue = 50000; // 50K VINDEX per life year
+            const lifeValue = 1000000;
+            const lifeYearValue = 50000;
             
             const baseHumanCost = (livesLost * lifeValue) + (livesLost * lifeYears * lifeYearValue);
             
             // Calculate compounding (10% annually, capped at 100 years)
             const compoundingYears = Math.min(yearsSince, 100);
-            const compoundingRate = 1.10; // 10% annual
+            const compoundingRate = 1.10;
             const compoundingMultiplier = Math.pow(compoundingRate, compoundingYears);
             
             // Apply trauma multiplier
             const traumaMultiplier = 1 + trauma;
             
-            // Calculate cultural damage
-            const culturalDamage = (artifacts * 50000) + (languages * 1000000);
+            // For Bengal: add cultural damage (textile industry destruction)
+            const culturalDamage = livesLost * 5000; // Cultural heritage loss per person
             
-            // Calculate economic damage
-            const economicDamage = (land * 10000) + (resources * 1000000);
+            // For Bengal: economic damage (industrial destruction)
+            const economicDamage = livesLost * 10000; // Economic potential loss per person
             
             // Total before caps
             let totalBeforeCaps = (baseHumanCost * traumaMultiplier * compoundingMultiplier) + culturalDamage + economicDamage;
             
-            // Apply global cap (100M VINDEX for genocide)
-            const globalCap = 100000000;
+            // Apply global cap (500M VINDEX for large-scale genocide)
+            const globalCap = 500000000;
             const cappedTotal = Math.min(totalBeforeCaps, globalCap);
             const capReduction = totalBeforeCaps - cappedTotal;
             
@@ -1804,7 +1556,7 @@
             document.getElementById('totalBeforeCaps').textContent = formatNumber(Math.round(totalBeforeCaps)) + ' VINDEX';
             document.getElementById('globalCap').textContent = '- ' + formatNumber(Math.round(capReduction)) + ' VINDEX';
             document.getElementById('finalReparations').textContent = formatNumber(Math.round(cappedTotal)) + ' VINDEX';
-            document.getElementById('formulaText').textContent = 'VINDEX = (Lives × 1M + LifeYears × 50K) × (1 + Trauma%) × (1.1)^Years';
+            document.getElementById('formulaText').textContent = 'VINDEX = (Lives × 1M + LifeYears × 50K) × (1 + Trauma%) × (1.1)^Years + Cultural + Economic Damage';
         }
 
         function calculateArtifactReparations() {
@@ -1814,12 +1566,12 @@
             const yearsHeld = parseInt(document.getElementById('yearsHeld').value);
             const tourismLoss = parseInt(document.getElementById('tourismLoss').value) || 0;
             
-            const baseValue = 50000; // 50K VINDEX base
+            const baseValue = 50000;
             const artifactBaseValue = baseValue * artifactClass * culturalSignificance;
             
             // Daily premium (0.01% daily = ~3.65% annually)
             const daysHeld = yearsHeld * 365;
-            const dailyRate = 0.0001; // 0.01%
+            const dailyRate = 0.0001;
             const accumulatedPremium = artifactBaseValue * (Math.pow(1 + dailyRate, daysHeld) - 1);
             
             // Tourism loss compensation (5% annual growth)
@@ -1827,14 +1579,18 @@
             const tourismYears = Math.min(yearsHeld, 50);
             const tourismCompensation = tourismLoss * 1000000 * (Math.pow(tourismAnnualRate, tourismYears) - 1);
             
+            // For Emerald Buddha: add spiritual value multiplier
+            const spiritualMultiplier = 10; // 10x for supreme religious artifact
+            const spiritualValue = artifactBaseValue * spiritualMultiplier;
+            
             // Total value
-            const totalValue = artifactBaseValue + accumulatedPremium + tourismCompensation;
+            const totalValue = spiritualValue + accumulatedPremium + tourismCompensation;
             
             // Update UI
             document.getElementById('resultTitle').textContent = 'Artifact: ' + artifactName;
             document.getElementById('resultType').textContent = 'CULTURAL THEFT';
             document.getElementById('totalVindex').textContent = formatNumber(Math.round(totalValue)) + ' VINDEX';
-            document.getElementById('baseHumanCost').textContent = formatNumber(Math.round(artifactBaseValue)) + ' VINDEX';
+            document.getElementById('baseHumanCost').textContent = formatNumber(Math.round(spiritualValue)) + ' VINDEX';
             document.getElementById('compounding').textContent = formatNumber(Math.round(accumulatedPremium)) + ' VINDEX';
             document.getElementById('traumaMultiplier').textContent = 'N/A';
             document.getElementById('culturalDamage').textContent = formatNumber(Math.round(tourismCompensation)) + ' VINDEX';
@@ -1842,7 +1598,7 @@
             document.getElementById('totalBeforeCaps').textContent = formatNumber(Math.round(totalValue)) + ' VINDEX';
             document.getElementById('globalCap').textContent = 'No cap applied';
             document.getElementById('finalReparations').textContent = formatNumber(Math.round(totalValue)) + ' VINDEX';
-            document.getElementById('formulaText').textContent = 'VINDEX = Base × Class × Cultural% × (1 + 0.01%)^Days + Tourism × (1.05)^Years';
+            document.getElementById('formulaText').textContent = 'VINDEX = Base × Class × Cultural% × Spiritual × (1 + 0.01%)^Days + Tourism × (1.05)^Years';
         }
 
         function calculateResourceReparations() {
@@ -1896,7 +1652,7 @@
             }, 1000);
         });
 
-        // Smooth scrolling for anchor links
+        // Smooth scrolling
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
